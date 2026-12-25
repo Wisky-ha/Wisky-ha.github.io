@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f3ec">
+<title>电力市场故事屋 · 从一张图开始</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%232f584b'/%3E%3Cpath d='M23 5 10 23h10l-3 12 14-19H21Z' fill='%23edd28b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+<style>aside.annotation{display:none!important}.chapter-tip{max-width:68ch}</style>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div id="progress" class="reading-progress" aria-hidden="true"></div>
+<header class="topbar">
+<a class="brand" href="#map"><span class="brand-symbol">ϟ</span><span>电力市场故事屋<small>一张网 · 七个故事 · 六章深读</small></span></a>
+<nav class="primary-nav" aria-label="主目录"><a href="#map" data-nav="map">总览图谱</a><a href="#stories" data-nav="stories">故事目录</a><a href="#learn" data-nav="learn">深入阅读</a><a href="#quiz" data-nav="quiz">应用题</a></nav>
+<div class="top-actions"><button id="help" class="help-button" aria-label="使用说明">?</button></div>
+</header>
+<div class="shell">
+<aside class="rail" aria-label="阅读位置"><p class="eyebrow">给 Wisky 的阅读小屋</p><h2 id="rail-title">先看全景，<br>再走进故事。</h2><div id="rail-content"></div><div class="rail-bottom"><span class="rail-pencil">✎</span><p>主线慢慢读，支线随时开。<br>读到想问的地方，点词展开。</p></div></aside>
+<main id="main" tabindex="-1">
+<div id="loading" class="loading"><span class="loader-mark">ϟ</span><h1>正在展开这张网…</h1><p>正在加载章节与题库…</p></div>
+<section id="page-map" class="page" hidden aria-labelledby="map-heading"></section>
+<section id="page-stories" class="page" hidden aria-labelledby="stories-heading"></section>
+<div id="story-pages"></div>
+<section id="page-learn" class="page" hidden aria-labelledby="learn-heading"></section>
+<section id="page-quiz" class="page" hidden aria-labelledby="quiz-heading"></section>
+<section id="page-source" class="page" hidden aria-labelledby="source-heading"></section>
+<footer class="site-footer"><span>Kuni × Wisky <span aria-hidden="true">🐾</span></span><p>一座虚构小城，几本彼此相连的账。</p><a href="#map">回到总图 ↑</a></footer>
+</main>
+</div>
+<dialog id="explanation" aria-labelledby="dialog-title"><div class="dialog-top"><span id="dialog-kicker" class="eyebrow">从这里，再往下一层</span><button id="close-dialog" class="close-button" aria-label="关闭弹窗">×</button></div><h2 id="dialog-title"></h2><div id="dialog-body"></div><button id="dialog-done" class="primary-button">回到刚才的地方 →</button></dialog>
+<div id="toast" class="toast" role="status"></div>
+<noscript><div class="no-script">本阅读器需要浏览器脚本，请启用脚本后刷新页面。</div></noscript>
+</body>
+</html>
